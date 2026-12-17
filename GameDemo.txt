@@ -1,0 +1,927 @@
+$ python3 main.py
+Player 1 (X) vs Player 2 (O)
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 
+Invalid input ''. Please enter an integer from 0 to 6.
+Player 1 (X), choose a column (0-6) or 'q' to quit: abc
+Invalid input 'abc'. Please enter an integer from 0 to 6.
+Player 1 (X), choose a column (0-6) or 'q' to quit: -1
+Column -1 is out of range. Please choose between 0 and 6.
+Player 1 (X), choose a column (0-6) or 'q' to quit: 7
+Column 7 is out of range. Please choose between 0 and 6.
+Player 1 (X), choose a column (0-6) or 'q' to quit: 0
+Player 1 (X) dropped a piece in column 0 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X . . . . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 0
+Player 2 (O) dropped a piece in column 0 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+O . . . . . .
+X . . . . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 0
+Player 1 (X) dropped a piece in column 0 (row 3).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X . . . . . .
+O . . . . . .
+X . . . . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 0
+Player 2 (O) dropped a piece in column 0 (row 2).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+O . . . . . .
+X . . . . . .
+O . . . . . .
+X . . . . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 0
+Player 1 (X) dropped a piece in column 0 (row 1).
+0 1 2 3 4 5 6
+. . . . . . .
+X . . . . . .
+O . . . . . .
+X . . . . . .
+O . . . . . .
+X . . . . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 0
+Player 2 (O) dropped a piece in column 0 (row 0).
+0 1 2 3 4 5 6
+O . . . . . .
+X . . . . . .
+O . . . . . .
+X . . . . . .
+O . . . . . .
+X . . . . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 0
+Column 0 is full! Legal columns: [1, 2, 3, 4, 5, 6]
+Player 1 (X), choose a column (0-6) or 'q' to quit: 1
+Player 1 (X) dropped a piece in column 1 (row 5).
+0 1 2 3 4 5 6
+O . . . . . .
+X . . . . . .
+O . . . . . .
+X . . . . . .
+O . . . . . .
+X X . . . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 1
+Player 2 (O) dropped a piece in column 1 (row 4).
+0 1 2 3 4 5 6
+O . . . . . .
+X . . . . . .
+O . . . . . .
+X . . . . . .
+O O . . . . .
+X X . . . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 2
+Player 1 (X) dropped a piece in column 2 (row 5).
+0 1 2 3 4 5 6
+O . . . . . .
+X . . . . . .
+O . . . . . .
+X . . . . . .
+O O . . . . .
+X X X . . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 2
+Player 2 (O) dropped a piece in column 2 (row 4).
+0 1 2 3 4 5 6
+O . . . . . .
+X . . . . . .
+O . . . . . .
+X . . . . . .
+O O O . . . .
+X X X . . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 3
+Player 1 (X) dropped a piece in column 3 (row 5).
+0 1 2 3 4 5 6
+O . . . . . .
+X . . . . . .
+O . . . . . .
+X . . . . . .
+O O O . . . .
+X X X X . . .
+
+GAME OVER! Player 1 (X) WINS! (Player 2 (O) lost.)
+Play again? (y/n): y
+
+Player 1 (X) vs Player 2 (O)
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 0
+Player 1 (X) dropped a piece in column 0 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X . . . . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 3
+Player 2 (O) dropped a piece in column 3 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X . . O . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 1
+Player 1 (X) dropped a piece in column 1 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X X . O . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 3
+Player 2 (O) dropped a piece in column 3 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . O . . .
+X X . O . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 0
+Player 1 (X) dropped a piece in column 0 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X . . O . . .
+X X . O . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 3
+Player 2 (O) dropped a piece in column 3 (row 3).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . O . . .
+X . . O . . .
+X X . O . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 1
+Player 1 (X) dropped a piece in column 1 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . O . . .
+X X . O . . .
+X X . O . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 3
+Player 2 (O) dropped a piece in column 3 (row 2).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . O . . .
+. . . O . . .
+X X . O . . .
+X X . O . . .
+
+GAME OVER! Player 2 (O) WINS! (Player 1 (X) lost.)
+Play again? (y/n): y
+
+Player 1 (X) vs Player 2 (O)
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 0
+Player 1 (X) dropped a piece in column 0 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X . . . . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 1
+Player 2 (O) dropped a piece in column 1 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X O . . . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 1
+Player 1 (X) dropped a piece in column 1 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. X . . . . .
+X O . . . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 2
+Player 2 (O) dropped a piece in column 2 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. X . . . . .
+X O O . . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 3
+Player 1 (X) dropped a piece in column 3 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. X . . . . .
+X O O X . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 2
+Player 2 (O) dropped a piece in column 2 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. X O . . . .
+X O O X . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 2
+Player 1 (X) dropped a piece in column 2 (row 3).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . X . . . .
+. X O . . . .
+X O O X . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 3
+Player 2 (O) dropped a piece in column 3 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . X . . . .
+. X O O . . .
+X O O X . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 6
+Player 1 (X) dropped a piece in column 6 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . X . . . .
+. X O O . . .
+X O O X . . X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 3
+Player 2 (O) dropped a piece in column 3 (row 3).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . X O . . .
+. X O O . . .
+X O O X . . X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 3
+Player 1 (X) dropped a piece in column 3 (row 2).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . X . . .
+. . X O . . .
+. X O O . . .
+X O O X . . X
+
+GAME OVER! Player 1 (X) WINS! (Player 2 (O) lost.)
+Play again? (y/n): y
+
+Player 1 (X) vs Player 2 (O)
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 2
+Player 1 (X) dropped a piece in column 2 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . X . . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 3
+Player 2 (O) dropped a piece in column 3 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . X O . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 1
+Player 1 (X) dropped a piece in column 1 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. X X O . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 2
+Player 2 (O) dropped a piece in column 2 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . O . . . .
+. X X O . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 0
+Player 1 (X) dropped a piece in column 0 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . O . . . .
+X X X O . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 0
+Player 2 (O) dropped a piece in column 0 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+O . O . . . .
+X X X O . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 1
+Player 1 (X) dropped a piece in column 1 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+O X O . . . .
+X X X O . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 1
+Player 2 (O) dropped a piece in column 1 (row 3).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. O . . . . .
+O X O . . . .
+X X X O . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 0
+Player 1 (X) dropped a piece in column 0 (row 3).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X O . . . . .
+O X O . . . .
+X X X O . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 0
+Player 2 (O) dropped a piece in column 0 (row 2).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+O . . . . . .
+X O . . . . .
+O X O . . . .
+X X X O . . .
+
+GAME OVER! Player 2 (O) WINS! (Player 1 (X) lost.)
+Play again? (y/n): y
+
+Player 1 (X) vs Player 2 (O)
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 0
+Player 1 (X) dropped a piece in column 0 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X . . . . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 2
+Player 2 (O) dropped a piece in column 2 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X . O . . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 1
+Player 1 (X) dropped a piece in column 1 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X X O . . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 5
+Player 2 (O) dropped a piece in column 5 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X X O . . O .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 3
+Player 1 (X) dropped a piece in column 3 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X X O X . O .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 0
+Player 2 (O) dropped a piece in column 0 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+O . . . . . .
+X X O X . O .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 4
+Player 1 (X) dropped a piece in column 4 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+O . . . . . .
+X X O X X O .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 1
+Player 2 (O) dropped a piece in column 1 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+O O . . . . .
+X X O X X O .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 6
+Player 1 (X) dropped a piece in column 6 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+O O . . . . .
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 3
+Player 2 (O) dropped a piece in column 3 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+O O . O . . .
+X X O X X O X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 2
+Player 1 (X) dropped a piece in column 2 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+O O X O . . .
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 4
+Player 2 (O) dropped a piece in column 4 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+O O X O O . .
+X X O X X O X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 5
+Player 1 (X) dropped a piece in column 5 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+O O X O O X .
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 6
+Player 2 (O) dropped a piece in column 6 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+O O X O O X O
+X X O X X O X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 0
+Player 1 (X) dropped a piece in column 0 (row 3).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X . . . . . .
+O O X O O X O
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 2
+Player 2 (O) dropped a piece in column 2 (row 3).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X . O . . . .
+O O X O O X O
+X X O X X O X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 1
+Player 1 (X) dropped a piece in column 1 (row 3).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X X O . . . .
+O O X O O X O
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 5
+Player 2 (O) dropped a piece in column 5 (row 3).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X X O . . O .
+O O X O O X O
+X X O X X O X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 3
+Player 1 (X) dropped a piece in column 3 (row 3).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X X O X . O .
+O O X O O X O
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 0
+Player 2 (O) dropped a piece in column 0 (row 2).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+O . . . . . .
+X X O X . O .
+O O X O O X O
+X X O X X O X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 4
+Player 1 (X) dropped a piece in column 4 (row 3).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+O . . . . . .
+X X O X X O .
+O O X O O X O
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 1
+Player 2 (O) dropped a piece in column 1 (row 2).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+O O . . . . .
+X X O X X O .
+O O X O O X O
+X X O X X O X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 6
+Player 1 (X) dropped a piece in column 6 (row 3).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+O O . . . . .
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 3
+Player 2 (O) dropped a piece in column 3 (row 2).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+O O . O . . .
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 2
+Player 1 (X) dropped a piece in column 2 (row 2).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+O O X O . . .
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 4
+Player 2 (O) dropped a piece in column 4 (row 2).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+O O X O O . .
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 5
+Player 1 (X) dropped a piece in column 5 (row 2).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+O O X O O X .
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 6
+Player 2 (O) dropped a piece in column 6 (row 2).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+O O X O O X O
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 0
+Player 1 (X) dropped a piece in column 0 (row 1).
+0 1 2 3 4 5 6
+. . . . . . .
+X . . . . . .
+O O X O O X O
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 2
+Player 2 (O) dropped a piece in column 2 (row 1).
+0 1 2 3 4 5 6
+. . . . . . .
+X . O . . . .
+O O X O O X O
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 1
+Player 1 (X) dropped a piece in column 1 (row 1).
+0 1 2 3 4 5 6
+. . . . . . .
+X X O . . . .
+O O X O O X O
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 5
+Player 2 (O) dropped a piece in column 5 (row 1).
+0 1 2 3 4 5 6
+. . . . . . .
+X X O . . O .
+O O X O O X O
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 3
+Player 1 (X) dropped a piece in column 3 (row 1).
+0 1 2 3 4 5 6
+. . . . . . .
+X X O X . O .
+O O X O O X O
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 0
+Player 2 (O) dropped a piece in column 0 (row 0).
+0 1 2 3 4 5 6
+O . . . . . .
+X X O X . O .
+O O X O O X O
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 4
+Player 1 (X) dropped a piece in column 4 (row 1).
+0 1 2 3 4 5 6
+O . . . . . .
+X X O X X O .
+O O X O O X O
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 1
+Player 2 (O) dropped a piece in column 1 (row 0).
+0 1 2 3 4 5 6
+O O . . . . .
+X X O X X O .
+O O X O O X O
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 6
+Player 1 (X) dropped a piece in column 6 (row 1).
+0 1 2 3 4 5 6
+O O . . . . .
+X X O X X O X
+O O X O O X O
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 3
+Player 2 (O) dropped a piece in column 3 (row 0).
+0 1 2 3 4 5 6
+O O . O . . .
+X X O X X O X
+O O X O O X O
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 2
+Player 1 (X) dropped a piece in column 2 (row 0).
+0 1 2 3 4 5 6
+O O X O . . .
+X X O X X O X
+O O X O O X O
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 4
+Player 2 (O) dropped a piece in column 4 (row 0).
+0 1 2 3 4 5 6
+O O X O O . .
+X X O X X O X
+O O X O O X O
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 5
+Player 1 (X) dropped a piece in column 5 (row 0).
+0 1 2 3 4 5 6
+O O X O O X .
+X X O X X O X
+O O X O O X O
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: 6
+Player 2 (O) dropped a piece in column 6 (row 0).
+0 1 2 3 4 5 6
+O O X O O X O
+X X O X X O X
+O O X O O X O
+X X O X X O X
+O O X O O X O
+X X O X X O X
+
+GAME OVER! It's a DRAW (board is full).
+Play again? (y/n): y
+
+Player 1 (X) vs Player 2 (O)
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 3
+Player 1 (X) dropped a piece in column 3 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . X . . .
+
+Player 2 (O), choose a column (0-6) or 'q' to quit: Q
+Game ended by user. Goodbye!
+Play again? (y/n): y
+
+Player 1 (X) vs Player 2 (O)
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: quit
+Game ended by user. Goodbye!
+Play again? (y/n): n
+Thanks for playing Connect-Four!
