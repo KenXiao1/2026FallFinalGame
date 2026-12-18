@@ -115,13 +115,13 @@ def fetchWinningMove (state: BoardState, player: int) -> int:
     This function returns -1 if nothing exists, or else returns the column that wins immediately.
 
     >>> s = board.create_game_state()
-    >>> find_winning_move(s, board.PLAYER_1)
+    >>> fetchWinningMove(s, board.PLAYER_1)
     -1
     >>> r = board.make_move(s, 0, board.PLAYER_1)
     >>> r = board.make_move(s, 1, board.PLAYER_1)
     >>> r = board.make_move(s, 2, board.PLAYER_1)
     >>> before = board.copy_state(s)
-    >>> find_winning_move(s, board.PLAYER_1)
+    >>> fetchWinningMove(s, board.PLAYER_1)
     3
     >>> s == before
     True

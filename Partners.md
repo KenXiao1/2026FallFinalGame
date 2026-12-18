@@ -12,7 +12,7 @@ Email: <ibelousov@haverford.edu>
 
 Contributions: I created the fetchWinningMove function and it's doctests in simpleRecursion.py. This function basically returns -1 if nothing exists, or else returns the column that wins immediately. I added pre and post conditions in board.py for make_move and also doctest that checks if undo restores the whole board. Also, invalid column input caused the program to crash, so I fixed that and made sure it took in the next allowed move. Moreover, strip whitespace when people input stuff so it doesn't get rejected.
 
-Connections to CS105: postconditions, preconditions, doctest
+Connections to CS105: functions, loops, conditionals, preconditions, postconditions, doctests
 
 ---
 
