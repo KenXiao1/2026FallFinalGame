@@ -1,6 +1,11 @@
 import board
 from board import BoardState
 import simpleRecursion
+import minimax
+import alphabeta
+
+MINIMAX_DEPTH: int = 4
+ALPHABETA_DEPTH: int = 5
 
 
 def player_label(player: int) -> str:
@@ -54,15 +59,23 @@ def choose_mode() -> int:
     asking: bool = True
     mode: int = 1
     while asking:
-        raw: str = input("Choose mode (1 = 2 Players, 2 = Player vs AI endgame): ")
+        raw: str = input(
+            "Choose mode (1 = 2 Players, 2 = Endgame AI, 3 = Minimax AI, 4 = Alpha-Beta AI): "
+        )
         if raw == "1":
             mode = 1
             asking = False
         elif raw == "2":
             mode = 2
             asking = False
+        elif raw == "3":
+            mode = 3
+            asking = False
+        elif raw == "4":
+            mode = 4
+            asking = False
         else:
-            print("Invalid input. Please enter 1 or 2.")
+            print("Invalid input. Please enter 1, 2, 3, or 4.")
     return mode
 
 
@@ -71,7 +84,11 @@ def play_game(mode: int):
     state: BoardState = board.create_game_state()
     if mode == 2:
         state = simpleRecursion.make_test_state()
-        print("Player 1 (X) [Human] vs Player 2 (O) [AI] (Endgame)")
+        print("Player 1 (X) [Human] vs Player 2 (O) [AI Endgame]")
+    elif mode == 3:
+        print(f"Player 1 (X) [Human] vs Player 2 (O) [Minimax depth={MINIMAX_DEPTH}]")
+    elif mode == 4:
+        print(f"Player 1 (X) [Human] vs Player 2 (O) [Alpha-Beta depth={ALPHABETA_DEPTH}]")
     else:
         print("Player 1 (X) vs Player 2 (O)")
 
@@ -85,6 +102,10 @@ def play_game(mode: int):
         col: int = -1
         if mode == 2 and current_player == board.PLAYER_2:
             col = simpleRecursion.choose_move(state, board.PLAYER_2)
+        elif mode == 3 and current_player == board.PLAYER_2:
+            col = minimax.choose_move(state, board.PLAYER_2, MINIMAX_DEPTH)
+        elif mode == 4 and current_player == board.PLAYER_2:
+            col = alphabeta.choose_move(state, board.PLAYER_2, ALPHABETA_DEPTH, True)
         else:
             col = prompt_for_move(state, current_player)
 

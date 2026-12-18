@@ -1,4 +1,6 @@
-$ python3 main.py
+Choose mode (1 = 2 Players, 2 = Endgame AI, 3 = Minimax AI, 4 = Alpha-Beta AI): 9
+Invalid input. Please enter 1, 2, 3, or 4.
+Choose mode (1 = 2 Players, 2 = Endgame AI, 3 = Minimax AI, 4 = Alpha-Beta AI): 1
 Player 1 (X) vs Player 2 (O)
 0 1 2 3 4 5 6
 . . . . . . .
@@ -131,6 +133,7 @@ X X X X . . .
 GAME OVER! Player 1 (X) WINS! (Player 2 (O) lost.)
 Play again? (y/n): y
 
+Choose mode (1 = 2 Players, 2 = Endgame AI, 3 = Minimax AI, 4 = Alpha-Beta AI): 1
 Player 1 (X) vs Player 2 (O)
 0 1 2 3 4 5 6
 . . . . . . .
@@ -223,6 +226,7 @@ X X . O . . .
 GAME OVER! Player 2 (O) WINS! (Player 1 (X) lost.)
 Play again? (y/n): y
 
+Choose mode (1 = 2 Players, 2 = Endgame AI, 3 = Minimax AI, 4 = Alpha-Beta AI): 1
 Player 1 (X) vs Player 2 (O)
 0 1 2 3 4 5 6
 . . . . . . .
@@ -345,6 +349,7 @@ X O O X . . X
 GAME OVER! Player 1 (X) WINS! (Player 2 (O) lost.)
 Play again? (y/n): y
 
+Choose mode (1 = 2 Players, 2 = Endgame AI, 3 = Minimax AI, 4 = Alpha-Beta AI): 1
 Player 1 (X) vs Player 2 (O)
 0 1 2 3 4 5 6
 . . . . . . .
@@ -457,6 +462,7 @@ X X X O . . .
 GAME OVER! Player 2 (O) WINS! (Player 1 (X) lost.)
 Play again? (y/n): y
 
+Choose mode (1 = 2 Players, 2 = Endgame AI, 3 = Minimax AI, 4 = Alpha-Beta AI): 1
 Player 1 (X) vs Player 2 (O)
 0 1 2 3 4 5 6
 . . . . . . .
@@ -889,6 +895,115 @@ X X O X X O X
 GAME OVER! It's a DRAW (board is full).
 Play again? (y/n): y
 
+Choose mode (1 = 2 Players, 2 = Endgame AI, 3 = Minimax AI, 4 = Alpha-Beta AI): 4
+Player 1 (X) [Human] vs Player 2 (O) [Alpha-Beta depth=5]
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 0
+Player 1 (X) dropped a piece in column 0 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X . . . . . .
+
+Player 2 (O) dropped a piece in column 3 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X . . O . . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 0
+Player 1 (X) dropped a piece in column 0 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X . . . . . .
+X . . O . . .
+
+Player 2 (O) dropped a piece in column 4 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X . . . . . .
+X . . O O . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 0
+Player 1 (X) dropped a piece in column 0 (row 3).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+. . . . . . .
+X . . . . . .
+X . . . . . .
+X . . O O . .
+
+Player 2 (O) dropped a piece in column 0 (row 2).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+O . . . . . .
+X . . . . . .
+X . . . . . .
+X . . O O . .
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 6
+Player 1 (X) dropped a piece in column 6 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+O . . . . . .
+X . . . . . .
+X . . . . . .
+X . . O O . X
+
+Player 2 (O) dropped a piece in column 2 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+O . . . . . .
+X . . . . . .
+X . . . . . .
+X . O O O . X
+
+Player 1 (X), choose a column (0-6) or 'q' to quit: 6
+Player 1 (X) dropped a piece in column 6 (row 4).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+O . . . . . .
+X . . . . . .
+X . . . . . X
+X . O O O . X
+
+Player 2 (O) dropped a piece in column 1 (row 5).
+0 1 2 3 4 5 6
+. . . . . . .
+. . . . . . .
+O . . . . . .
+X . . . . . .
+X . . . . . X
+X O O O O . X
+
+GAME OVER! Player 2 (O) WINS! (Player 1 (X) lost.)
+Play again? (y/n): y
+
+Choose mode (1 = 2 Players, 2 = Endgame AI, 3 = Minimax AI, 4 = Alpha-Beta AI): 1
 Player 1 (X) vs Player 2 (O)
 0 1 2 3 4 5 6
 . . . . . . .
@@ -908,20 +1023,7 @@ Player 1 (X) dropped a piece in column 3 (row 5).
 . . . . . . .
 . . . X . . .
 
-Player 2 (O), choose a column (0-6) or 'q' to quit: Q
-Game ended by user. Goodbye!
-Play again? (y/n): y
-
-Player 1 (X) vs Player 2 (O)
-0 1 2 3 4 5 6
-. . . . . . .
-. . . . . . .
-. . . . . . .
-. . . . . . .
-. . . . . . .
-. . . . . . .
-
-Player 1 (X), choose a column (0-6) or 'q' to quit: quit
+Player 2 (O), choose a column (0-6) or 'q' to quit: q
 Game ended by user. Goodbye!
 Play again? (y/n): n
 Thanks for playing Connect-Four!
