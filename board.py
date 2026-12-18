@@ -96,7 +96,9 @@ def make_move(state: BoardState, col: int, player: int) -> int:
             return -1
 
         else:
+            assert state[row][col] == EMPTY
             state[row][col] = player
+            assert state[row][col] == player
             return row
     else:
         return -1
@@ -109,10 +111,13 @@ def undo_move(state: BoardState, col: int) -> int:
     >>> undo_move(s, 3)
     -1
 
-
+    >>> r = make_move(s, 0, PLAYER_1) 
+    >>> before = copy_state(s)
     >>> r = make_move(s, 3, PLAYER_1)
     >>> (undo_move(s, 3), s[5][3])
     (5, 0)
+    >>> s == before
+    True
 
     """
     if col < 0 or col >= COLS:

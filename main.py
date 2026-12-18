@@ -35,13 +35,18 @@ def prompt_for_move(state: BoardState, player: int) -> int:
     while asking:
         raw: str = input(
             f"{player_label(player)}, choose a column (0-6) or 'q' to quit: "
-        )
+        ).strip()
 
         if raw.lower() == "q" or raw.lower() == "quit":
             chosen_col = -1
             asking = False
         elif is_integer_text(raw):
-            col: int = int(raw)
+            try:
+                col: int = int(raw)
+            except ValueError:
+                print(f"Invalid input '{raw}'. Please enter an integer from 0 to 6.")
+                continue
+
             if col < 0 or col >= board.COLS:
                 print(f"Column {col} is out of range. Please choose between 0 and 6.")
             elif board.is_legal_move(state, col):
