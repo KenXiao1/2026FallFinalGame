@@ -1,5 +1,6 @@
 import board
 from board import BoardState
+import simpleRecursion
 
 
 def player_label(player: int) -> str:
@@ -49,19 +50,43 @@ def prompt_for_move(state: BoardState, player: int) -> int:
     return chosen_col
 
 
-def play_game() -> None:
+def choose_mode() -> int:
+    asking: bool = True
+    mode: int = 1
+    while asking:
+        raw: str = input("Choose mode (1 = 2 Players, 2 = Player vs AI endgame): ")
+        if raw == "1":
+            mode = 1
+            asking = False
+        elif raw == "2":
+            mode = 2
+            asking = False
+        else:
+            print("Invalid input. Please enter 1 or 2.")
+    return mode
+
+
+def play_game(mode: int):
 
     state: BoardState = board.create_game_state()
+    if mode == 2:
+        state = simpleRecursion.make_test_state()
+        print("Player 1 (X) [Human] vs Player 2 (O) [AI] (Endgame)")
+    else:
+        print("Player 1 (X) vs Player 2 (O)")
+
     current_player: int = board.PLAYER_1
     game_running: bool = True
-
-    print("Player 1 (X) vs Player 2 (O)")
 
     print(board.format_board(state))
     print()
 
     while game_running:
-        col: int = prompt_for_move(state, current_player)
+        col: int = -1
+        if mode == 2 and current_player == board.PLAYER_2:
+            col = simpleRecursion.choose_move(state, board.PLAYER_2)
+        else:
+            col = prompt_for_move(state, current_player)
 
         if col == -1:
             print("Game ended by user. Goodbye!")
@@ -100,7 +125,8 @@ def main():
 
     keep_playing: bool = True
     while keep_playing:
-        play_game()
+        mode: int = choose_mode()
+        play_game(mode)
         again: str = input("Play again? (y/n): ")
         if again == "y":
             print()

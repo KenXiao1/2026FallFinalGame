@@ -249,8 +249,15 @@ def format_board(state: BoardState) -> str:
     return result
 
 
-if __name__ == "__main__":
+def _test():
     import doctest
 
-    doctest.testmod(verbose=False)
-    print("board.py doctests done")
+    result = doctest.testmod()
+    if result[0] == 0:
+        print("Wahoo! Passed all", result[1], __file__.split("/")[-1], "tests!")
+    else:
+        print("Rats!")
+
+
+if __name__ == "__main__":
+    _test()
