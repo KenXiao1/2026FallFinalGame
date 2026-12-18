@@ -8,3 +8,5 @@ Contributions: I added pre and post conditions in board.py for make_move and als
 Name: Jhair Ventocilla  
 Email: jventocill@haverford.edu  
 
+
+Jhair Ventocilla contribution: I simplified two functions in board.py without changing their behavior. I rewrote copy_state to copy the board in one line instead of a nested loop, and get_legal_moves as a list comprehension instead of a loop (commit 55d5464).
