@@ -110,6 +110,28 @@ def choose_move(state: BoardState, ai_player: int) -> int:
             best_col = col
     return best_col
 
+def fetchWinningMove (state: BoardState, player: int) -> int:
+    """
+    This function returns -1 if nothing exists, or else returns the column that wins immediately.
+
+    >>> s = board.create_game_state()
+    >>> find_winning_move(s, board.PLAYER_1)
+    -1
+    >>> r = board.make_move(s, 0, board.PLAYER_1)
+    >>> r = board.make_move(s, 1, board.PLAYER_1)
+    >>> r = board.make_move(s, 2, board.PLAYER_1)
+    >>> before = board.copy_state(s)
+    >>> find_winning_move(s, board.PLAYER_1)
+    3
+    >>> s == before
+    True
+    """
+    for column in board.get_legal_moves(state):
+        nextState: BoardState = board.copy_state(state)
+        board.make_move(nextState, column, player)
+        if board.check_winner(nextState) == player:
+            return column
+    return -1
 
 def _test():
     import doctest
