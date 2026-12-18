@@ -40,13 +40,7 @@ def copy_state(state: BoardState) -> BoardState:
     >>> s[5][0] == EMPTY and c[5][0] == PLAYER_1
     True
     """
-    copied: BoardState = []
-    for r in range(ROWS):
-        new_row: list[int] = []
-        for c in range(COLS):
-            new_row.append(state[r][c])
-        copied.append(new_row)
-    return copied
+    return [row[:] for row in state]
 
 
 def is_legal_move(state: BoardState, col: int) -> bool:
@@ -71,11 +65,7 @@ def get_legal_moves(state: BoardState) -> list[int]:
     >>> get_legal_moves(s)
     [0, 1, 2, 3, 4, 5, 6]
     """
-    legal_cols: list[int] = []
-    for col in range(COLS):
-        if is_legal_move(state, col):
-            legal_cols.append(col)
-    return legal_cols
+    return [col for col in range(COLS) if is_legal_move(state, col)]
 
 
 def make_move(state: BoardState, col: int, player: int) -> int:
