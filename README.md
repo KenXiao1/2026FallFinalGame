@@ -46,10 +46,3 @@ Depth 6:
   alphabeta         col=4  score=56  nodes=12909  time=161.49ms  speedup=11.4x  same_move=True
   alphabeta+order   col=4  score=56  nodes=4799  time=53.75ms  speedup=34.4x  same_score=True
 ```
-
-## Acknowledgments
-
-Thanks to 
-https://github.com/KeithGalli/Connect4-Python
-
-https://en.wikipedia.org/wiki/Alpha%E2%80%93beta_pruning
